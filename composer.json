@@ -1,0 +1,6 @@
+{
+    "require": {
+        "picqer/php-barcode-generator": "^3.3",
+        "dompdf/dompdf": "^3.1"
+    }
+}
